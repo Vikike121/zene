@@ -1,0 +1,123 @@
+* {
+    padding: 0;
+    margin: 0;
+      box-sizing: border-box;
+}
+
+body {
+    width: 80%;
+    max-width: 852px;
+    margin: 0 auto;
+    background-color: rgb(224, 224, 144);
+    font-family: 'Calibri', Garamond, 'Comic Sans MS';
+    font-size: 12px;
+}
+
+main {
+    border: #ac8564 solid;
+}
+
+nav {
+    background: url('kepek/bg-nav.png') no-repeat center;
+    background-size: cover;
+    margin-top: 3px;
+}
+nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+
+
+nav li {
+    font-family: 'Margarine',cursive;
+    text-transform: uppercase;
+    font-size: 18px;
+    height: 45px;
+     margin: auto;
+    
+}
+
+a:hover {
+    background-color: rgb(175, 164, 67);
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+
+header {
+    height: 112px;
+    padding: 3px;
+    background: url('kepek/zkar_header.jpg') no-repeat center;
+}
+
+
+p {
+    background-color: rgba(189,183,120,0.5);
+    color: #5a4535;
+    text-align: justify;
+    font-family: 'Calibri', Garamond, 'Comic Sans MS';
+    font-size: 12px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+img {
+    max-width: 100%;
+    padding: 20px;
+}
+
+article {
+    border: 1px solid #999658;
+    padding: 5px;
+}
+
+h1 {
+    font-family: 'Margarine', cursive;
+    color: darkcyan;
+    font-weight: bold;
+    padding: 20px;
+}
+h2 {
+    font-family: 'Margarine', cursive;
+    color: darkcyan;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-color: rgba(190,165,50,0.5);
+    border-top: 2px dotted #5a4535;
+    border-bottom: 2px dotted #5a4535;
+    padding: 10px;
+    text-align: center;
+}
+
+aside {
+    display: grid;
+    grid-template-columns: 2fr;
+
+}
+
+table {
+    margin: auto;
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #999658;
+}
+
+th, td {
+    padding: 5px;
+    text-align: left;
+}
+
+@media  and {
+    
+}
